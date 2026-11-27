@@ -80,7 +80,12 @@ const shell = header() + `<main id="main-content">` + body + `</main>` + footer(
         gtag('js', new Date());
         gtag('config', gaId, { anonymize_ip: true });
         window.__GA_ID = gaId;
-        var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId; document.head.appendChild(s);
+        // Strict mode: Google's script is only loaded after the visitor accepts.
+        window.__loadGA = function () {
+          if (window.__gaLoaded) return; window.__gaLoaded = true;
+          var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId; document.head.appendChild(s);
+        };
+        if (granted) window.__loadGA();
       </script>
     )}
   </head>
