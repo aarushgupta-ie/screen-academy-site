@@ -10,7 +10,7 @@
 // ID of the enquiries Google Sheet: the long code in its address, between /d/ and /edit.
 const SHEET_ID = '1jr2hehvovcv2p72lIwSGOeffEserIYxPXfvtdYChMJs';
 const SHEET_NAME = 'Enquiries';           // tab the rows are written to (created if missing)
-const NOTIFY_EMAIL = '';                  // e.g. 'enquiries@yourdomain.org' – leave '' to turn off email alerts
+const NOTIFY_EMAIL = 'invinciblecosmic16@gmail.com';                  // e.g. 'enquiries@yourdomain.org' – leave '' to turn off email alerts
 const ALLOWED_TYPES = [
   'General enquiry', 'Fellowship query', 'Partner institute', 'Film Club / Masterclass',
   'Membership nomination or query', 'Patron enquiry', 'Organisational partnership', 'Media and press',
