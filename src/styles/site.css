@@ -141,3 +141,25 @@ dl dd{min-width:0;overflow-wrap:anywhere}dl dd .simple-link{white-space:normal;d
 .consent-actions{display:flex;gap:10px;justify-content:flex-end}
 .consent-actions .btn{padding:10px 18px;font-size:12px}
 @media(max-width:760px){.consent{left:12px;right:12px;bottom:76px;max-width:none}}
+/* ---- accessibility: WCAG AA text contrast ---- */
+:root{--muted:#5f595d;--red-text:#b52121}
+.eyebrow:not(.light){color:var(--red-text)}
+.sect-dark .eyebrow,.upcoming .eyebrow,.page-hero .eyebrow,.hc .eyebrow,.nf .eyebrow{color:#e9aca0}
+.inline-link{color:var(--red-text);border-bottom-color:rgba(181,33,33,.4)}
+.section-description,.result-count{color:var(--muted)}
+.sect-dark .section-description{color:#d0c6c5}
+.form-group small{color:#685f62}
+.brand-sub{color:#6a5f5a}
+.step-n{color:#8a7458}
+.patron-visit,.media-link .simple-link{color:var(--red-text)}
+/* ---- contrast fixes (round 2) ---- */
+.step .step-n,.stepgrid .step-n,.grid .step .step-n{color:#8a7458}
+.nf .btn-soft,.ty .btn-soft{color:var(--ink);background:#f5eee4}
+.article-meta .tag,.tag{color:#5f554f}
+.dark-card .simple-link,.sect-dark .simple-link{color:#e6dcdf;border-bottom-color:rgba(255,255,255,.35)}
+/* ---- Instagram click-to-load ---- */
+.ig-facade{min-height:420px;display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#fff 0%,#f7f1ea 100%)}
+.ig-placeholder{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding:34px 26px;color:#7a2f6b}
+.ig-ph-title{font-family:Georgia,serif;font-size:22px;color:var(--ink);margin:6px 0 0}
+.ig-ph-note{font-size:13px;color:var(--muted);margin:0 0 8px}
+.ig-placeholder small{font-size:11px;color:var(--muted)}
