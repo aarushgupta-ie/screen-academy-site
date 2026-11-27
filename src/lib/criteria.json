@@ -1,0 +1,801 @@
+[
+ {
+  "category": "Best Film",
+  "criteria": [
+   {
+    "name": "Creativity and Overall Experience",
+    "q": "Does the film offer a powerful viewing experience across all segments of the film, using the creative tools at the medium’s disposal? Whether the film adheres to conventional blockbuster storytelling modes or diverges from them, is its structure and style in consonance with its thematic priorities? Are these consistently conveyed to the viewer impactfully? Does the film display a strong internal logic through its overall creative vision?"
+   },
+   {
+    "name": "Compelling Storyline or Characterizations",
+    "q": "Are you drawn into the film’s world, whether to be entertained and/or to reflect upon an idea, a range of emotions, and aspects of lives and characters, by powerful and well-developed storylines? Are the themes of the film crafted into a powerful story? Are all the characters essayed in a manner that rings true to the story, providing the psychological arcs, emotional depths, or larger-than-life mass-oriented performativity demanded by their roles?"
+   },
+   {
+    "name": "Impactful Somatic/ Emotional Registers",
+    "q": "Where relevant, does the film’s use of music, dance, action, lyrics and other non-verbal affective and ambient elements strengthen its narrative or thematic preoccupations?"
+   },
+   {
+    "name": "Technical Excellence",
+    "q": "Do all the elements of filmmaking, including editing, cinematography, costuming, lighting, sound, music, dance, choreography, locations, sets and design work in tandem and at the highest level of excellence? Do they contribute to strengthen the film’s overall impact?"
+   },
+   {
+    "name": "Viewer Connectivity",
+    "q": "Has the film shown an extraordinary ability to connect with audiences through its themes, range of performances, and narrative or non-narrative techniques? This will apply differently to mainstream and independent films, but does the film display or promise to leave a lasting imprint on its audiences, the film industry, or cinema?"
+   },
+   {
+    "name": "Innovation",
+    "q": "Does the film articulate an unrecognised zeitgeist? Alternatively, does the film expand or contribute to your appreciation of the medium of filmmaking? Are there aspects of this film-making that you value greatly and would like to see represented more significantly in Indian or global cinema? Has it stood out as exceptional to you in relation to the other popular or independent films released this year?"
+   }
+  ]
+ },
+ {
+  "category": "Best Director",
+  "criteria": [
+   {
+    "name": "Personal Signature",
+    "q": "Does this film carry a distinctive and unique directorial perspective with its treatment of narrative, themes and characters in ways that leave an imprint on the material, allowing the film to transcend its plot and story?"
+   },
+   {
+    "name": "Originality and Stylistic Innovation",
+    "q": "In addition to offering well-crafted excellence, does the film surprise, extend, or introduce something new into cinema’s prevalent cultural and artistic vocabularies? Does it nudge well-worn genres, themes, and characters in new directions? Does the film convey a strength of underlying viewpoint that is refreshing or startling?"
+   },
+   {
+    "name": "Superlative Handling of Themes",
+    "q": "Does the director handle new or familiar themes in complex, nuanced, and in-depth ways, demonstrating the force of their input?"
+   },
+   {
+    "name": "Stylistic Cohesion",
+    "q": "Extending the director’s cinematic signature, do the film’s stylistic elements cohere together to build a powerful and impactful whole?"
+   },
+   {
+    "name": "Techniques and Collaborations",
+    "q": "In conjunction with the individuality of the film’s creative signature, does it convey directorial ability to draw out the best creative and technical work from the film’s team, ranging from its writers, actors, DOP, cinematographer , sound designers, casting crew, musicians, singers and choreographers? Does the team appear to deliver above and beyond their work with other filmmakers?"
+   }
+  ]
+ },
+ {
+  "category": "Best Actor (Male)",
+  "criteria": [
+   {
+    "name": "Authenticity",
+    "q": "Did the actor make all aspects of the character believable and credible? Whether the film’s premise is realistic or fantastical, does the actor convincingly inhabit the role and lift it to new levels of relatability?"
+   },
+   {
+    "name": "Depth and Range",
+    "q": "Does the actor give the character layers, texture, and depth? Is the actor able to deliver the film’s content powerfully, and provide arcs of transformation when demanded by the role, or nuances that allow audiences to forget that they are watching a performance?"
+   },
+   {
+    "name": "Control",
+    "q": "Does the actor show consistent and masterful control over their body, dialogue, voice, timbre and facial micro-expressions throughout the film, in ways that subsumes or integrates their persona with that of their character?"
+   },
+   {
+    "name": "Presence and Power",
+    "q": "Does the presence of an actor on screen put their character’s role into powerful focus, including in the sequences when they interact with other characters, environmental elements, action, and story? Do they leave a strong imprint on you and on the film’s audiences?"
+   },
+   {
+    "name": "Portrayal of Masculinity",
+    "q": "Although a character’s role is not written by the actor , it is interpreted by them. Recognition of the best male performance implicitly evaluates masculinity itself as a kind of performance, as delineated by the role and brought to life by actors. To what extent does the actor’s exploration of the role, whether positive or with negative shades, allow unexpected insights or create shifts in cultural conversations and expectations around masculinity, gender , and sexuality, in ways that you consider to be generative?"
+   }
+  ]
+ },
+ {
+  "category": "Best Actor (Female)",
+  "criteria": [
+   {
+    "name": "Authenticity",
+    "q": "Did the actor make all aspects of the character believable and credible? Whether the film’s premise is realistic or fantastical, does the actor convincingly inhabit the role and lift it to new levels of relatability?"
+   },
+   {
+    "name": "Depth and Range",
+    "q": "Does the actor give the character layers, texture, and depth? Is the actor able to deliver the film’s content powerfully, and provide arcs of transformation when demanded by the role, or nuances that allow audiences to forget that they are watching a performance?"
+   },
+   {
+    "name": "Control",
+    "q": "Does the actor show consistent and masterful control over their body, dialogue, voice, timbre and facial micro-expressions throughout the film, in ways that subsumes or integrates their persona with that of their character?"
+   },
+   {
+    "name": "Presence and Power",
+    "q": "Does the presence of an actor on screen put their character’s role into powerful focus, including in the sequences when they interact with other characters, environmental elements, action, and story? Do they leave a strong imprint on you and on the film’s audiences?"
+   },
+   {
+    "name": "Portrayal of Femininity",
+    "q": "Although a character’s role is not written by the actor , it is interpreted by them. Recognition of the best female performance implicitly evaluates femininity as performative act, as delineated by the role and brought to life by actors. To what extent does the actor’s exploration of the role, whether positive or with negative shades, allow unexpected insights or create shifts in cultural conversations and expectations around gender , womanhood, and sexuality in generative ways?"
+   }
+  ]
+ },
+ {
+  "category": "Best Actor in a Supporting Role (Male)",
+  "criteria": [
+   {
+    "name": "Authenticity",
+    "q": "Did the actor make all aspects of the character believable and credible? Whether the film’s premise is realistic or fantastical, does the actor convincingly inhabit the role and lift it to new measures of relatability?"
+   },
+   {
+    "name": "Character Impact",
+    "q": "Despite appearing on screen for less time, or less centrally than the lead actors, did the actor give their role layers, texture, and depth? Do they leave a strong impact on the film?"
+   },
+   {
+    "name": "Screen Presence",
+    "q": "Does the presence of an actor on screen put their character’s role into powerful focus in the sequences when they interact with lead characters, environmental elements, action, and story?"
+   },
+   {
+    "name": "Control",
+    "q": "Does the actor show consistent control over their body, dialogue, voice, timbre and facial micro-expressions throughout the film, in ways that subsumes or integrates their persona with that of their character?"
+   },
+   {
+    "name": "Portrayal of Masculinity",
+    "q": "This final criterion is offered as a talking point for Academy members, for the occasions when it may seem relevant. Although a character’s role is not written by the actor , it is interpreted by them. Recognition of the best supporting male performance implicitly evaluates masculinity itself as a kind of performance, as delineated by the role and brought to life by actors. To what extent does the actor’s exploration of the role, whether positive or with negative shades, allow unexpected insights or create shifts in cultural conversations and expectations around masculinity, gender , and sexuality, in ways that you consider to be generative?"
+   }
+  ]
+ },
+ {
+  "category": "Best Actor in a Supporting Role (Female)",
+  "criteria": [
+   {
+    "name": "Authenticity",
+    "q": "Did the actor make all aspects of the character believable and credible? Whether the film’s premise is realistic or fantastical, does the actor convincingly inhabit the role and lift it to new measures of relatability?"
+   },
+   {
+    "name": "Character Impact",
+    "q": "Despite appearing on screen for less time, or less centrally than the lead actors, did the actor give their role layers, texture, and depth? Do they leave a strong impact on the film?"
+   },
+   {
+    "name": "Screen Presence",
+    "q": "Does the presence of an actor on screen put their character’s role into powerful focus in the sequences when they interact with lead characters, environmental elements, action, and story?"
+   },
+   {
+    "name": "Control",
+    "q": "Does the actor show consistent control over their body, dialogue, voice, timbre and facial micro-expressions throughout the film, in ways that subsumes or integrates their persona with that of their character?"
+   },
+   {
+    "name": "Portrayal of Femininity",
+    "q": "This final criterion is offered as a talking point for the academy members, for the occasions when it may seem relevant. Although a character’s role is not written by the actor , it is interpreted by them. Recognition of the best supporting female performance implicitly evaluates femininity as performative act, as delineated by the role and brought to life by actors. To what extent does the actor’s exploration of the role, whether positive or with negative shades, allow unexpected insights or create shifts in cultural conversations and expectations around gender , womanhood, and sexuality in generative ways?"
+   }
+  ]
+ },
+ {
+  "category": "Debut Director",
+  "criteria": [
+   {
+    "name": "Mastery of Craft",
+    "q": "Does the candidate display an exceptional expertise or innovative and novel approach to filmmaking, despite being at an early stage in their career?"
+   },
+   {
+    "name": "Personal Signature",
+    "q": "Does this film carry a distinctive and unique directorial perspective with its treatment of narrative, themes and characters in ways that leave an imprint on the material, allowing the film to transcend its plot and story?"
+   },
+   {
+    "name": "Originality and Stylistic Innovation",
+    "q": "In addition to offering well-crafted excellence, does the film surprise, extend, or introduce something new into cinema’s prevalent cultural and artistic vocabularies? Does it nudge well-worn genres, themes, and characters in new directions? Does the film convey a strength of underlying viewpoint that is refreshing or startling?"
+   },
+   {
+    "name": "Superlative Handling of Themes",
+    "q": "Does the director handle new or familiar themes in complex, nuanced, and in-depth ways, demonstrating the force of their input?"
+   },
+   {
+    "name": "Stylistic Cohesion",
+    "q": "Extending the director’s cinematic signature, do the film’s stylistic elements cohere together to build a powerful and impactful whole?"
+   },
+   {
+    "name": "Techniques and Collaborations",
+    "q": "In conjunction with the individuality of the film’s creative signature, does it convey directorial ability to draw out the best creative and technical work from the film’s team, ranging from its writers, actors, DOP, cinematographer , sound designers, casting crew, musicians, singers and choreographers? Does the team appear to deliver above and beyond their work with other filmmakers?"
+   }
+  ]
+ },
+ {
+  "category": "Breakthrough New Actor (Male)",
+  "criteria": [
+   {
+    "name": "Mastery of Craft",
+    "q": "Does the candidate display an exceptional expertise or innovative and novel approach to acting, despite being at an early stage in their career?"
+   },
+   {
+    "name": "Authenticity",
+    "q": "Did the actor make all aspects of the character believable and credible? Whether the film’s premise is realistic or fantastical, does the actor convincingly inhabit the role and lift it to new levels of relatability?"
+   },
+   {
+    "name": "Depth and Range",
+    "q": "Does the actor give the character layers, texture, and depth? Is the actor able to deliver the film’s content powerfully, and provide arcs of transformation when demanded by the role, or nuances that allow audiences to forget that they are watching a performance?"
+   },
+   {
+    "name": "Control",
+    "q": "Does the actor show consistent and masterful control over their body, dialogue, voice, timbre and facial micro-expressions throughout the film, in ways that subsumes or integrates their persona with that of their character?"
+   },
+   {
+    "name": "Presence and Power",
+    "q": "Does the presence of an actor on screen put their character’s role into powerful focus, including in the sequences when they interact with other characters, environmental elements, action, and story? Do they leave a strong imprint on you and on the film’s audiences?"
+   },
+   {
+    "name": "Portrayal of Masculinity",
+    "q": "Although a character’s role is not written by the actor , it is interpreted by them. Recognition of the best male performance implicitly evaluates masculinity itself as a kind of performance, as delineated by the role and brought to life by actors. To what extent does the actor’s exploration of the role, whether positive or with negative shades, allow unexpected insights or create shifts in cultural conversations and expectations around masculinity, gender , and sexuality, in ways that you consider to be generative?"
+   }
+  ]
+ },
+ {
+  "category": "Breakthrough New Actor (Female)",
+  "criteria": [
+   {
+    "name": "Mastery of Craft",
+    "q": "Does the candidate display an exceptional expertise or innovative and novel approach to acting, despite being at an early stage in their career?"
+   },
+   {
+    "name": "Authenticity",
+    "q": "Did the actor make all aspects of the character believable and credible? Whether the film’s premise is realistic or fantastical, does the actor convincingly inhabit the role and lift it to new levels of relatability?"
+   },
+   {
+    "name": "Depth and Range",
+    "q": "Does the actor give the character layers, texture, and depth? Is the actor able to deliver the film’s content powerfully, and provide arcs of transformation when demanded by the role, or nuances that allow audiences to forget that they are watching a performance?"
+   },
+   {
+    "name": "Control",
+    "q": "Does the actor show consistent and masterful control over their body, dialogue, voice, timbre and facial micro-expressions throughout the film, in ways that subsumes or integrates their persona with that of their character?"
+   },
+   {
+    "name": "Presence and Power",
+    "q": "Does the presence of an actor on screen put their character’s role into powerful focus, including in the sequences when they interact with other characters, environmental elements, action, and story? Do they leave a strong imprint on you and on the film’s audiences?"
+   },
+   {
+    "name": "Portrayal of Femininity",
+    "q": "Although a character’s role is not written by the actor , it is interpreted by them. Recognition of the best female performance implicitly evaluates femininity as performative act, as delineated by the role and brought to life by actors. To what extent does the actor’s exploration of the role, whether positive or with negative shades, allow unexpected insights or create shifts in cultural conversations and expectations around gender , womanhood, and sexuality in generative ways?"
+   }
+  ]
+ },
+ {
+  "category": "Best Dialogue",
+  "criteria": [
+   {
+    "name": "Authenticity and Relatability",
+    "q": "Are the dialogues believable and relevant to the context or character that they represent? Do they bring out a character or region’s nature, personality, and nuances? Do the dialogues convey a wide range of emotions and capture sentiments or circumstances in relatable ways?"
+   },
+   {
+    "name": "Pacing and Relevance",
+    "q": "Does the dialogue fit the film’s story exceptionally well? Does it advance key elements of story, plot, and character by motivating actions and capturing emotions? Is the dialogue pitch perfect, without being over-written or too spare for their context?"
+   },
+   {
+    "name": "Viewer Connectivity",
+    "q": "Has the dialogue shown an extraordinary ability to connect with audiences through its imaginative, poetic, or colloquial appeal? Are the dialogues memorable and impactful in themselves? Are they quoted or quotable outside the context of the film, demonstrating a potential to have universal appeal and to go viral?"
+   },
+   {
+    "name": "Power and Impact",
+    "q": "Does the dialogue set new the standards for the use of language in cinema?"
+   }
+  ]
+ },
+ {
+  "category": "Best Background Score",
+  "criteria": [
+   {
+    "name": "Creativity and Overall Experience",
+    "q": "Does the film’s background score offer a powerful audiovisual experience? Are the film’s structure, style and themes almost unimaginable without the background score? Is it one of the most powerful elements of the film?"
+   },
+   {
+    "name": "Technical Excellence",
+    "q": "Are all aspects of the scoring, including its melody, quality, and execution, at the highest level of perfection?"
+   },
+   {
+    "name": "Impactful Somatic/ Emotional Registers",
+    "q": "Does the score enhance the film’s overall impact? Where relevant, does the background score strengthen the film’s narrative or thematic preoccupations?"
+   },
+   {
+    "name": "Viewer Connectivity",
+    "q": "Does the film’s background score display or promise to leave a lasting imprint on its audiences, the film industry, and cinematic legacies?"
+   },
+   {
+    "name": "Innovation",
+    "q": "Does the film’s background score introduce a soundscape to the culture and cinematic world that feel both novel yet resonant?"
+   }
+  ]
+ },
+ {
+  "category": "Best Song",
+  "criteria": [
+   {
+    "name": "Creativity and Overall Experience",
+    "q": "Does the film’s song offer a powerful audio-visual experience? Whether the film’s song contributes to the film’s plot/story or diverges from it, does it consistently enhance the film’s overall audio, visual and emotional appeal? Are these consistently conveyed to the viewer impactfully and innovatively?"
+   },
+   {
+    "name": "Musical and Technical Excellence",
+    "q": "Does the song have stellar melody and harmony? Does the song work in tandem with the choreography and narrative structure at the highest level of excellence? Are all aspects of the song—its lyrics, rendition, composition, orchestration, use in the film—technically and artistically superlative?"
+   },
+   {
+    "name": "Viewer Connectivity",
+    "q": "Has the film shown an extraordinary ability to connect with audiences? This will apply differently to mainstream and independent films, but does the film’s song display or promise to leave a lasting imprint on its audiences, the film industry, and musical legacies?"
+   },
+   {
+    "name": "Innovation",
+    "q": "Does the song articulate an unrecognized zeitgeist? Alternatively, does the song contribute to your appreciation of the use of music in the medium of filmmaking?"
+   },
+   {
+    "name": "Modularity",
+    "q": "Although part of the film, does the song almost seem to be able to transcend it? Has the song demonstrated the ability to set a trend or go viral?"
+   }
+  ]
+ },
+ {
+  "category": "Best Playback Singer (Male)",
+  "criteria": [
+   {
+    "name": "Voice control and Technical Excellence",
+    "q": "Has the singer performed a song at the highest level of excellence? Have they demonstrated consistent and masterful control over their voice, timbre and modulations?"
+   },
+   {
+    "name": "Creativity and Overall Experience",
+    "q": "Did their performance in the film offer a powerful listening experience? Does their work inevitably raise the quality of the film and become memorable even beyond the film?"
+   },
+   {
+    "name": "Viewer Connectivity",
+    "q": "Has the singer shown an extraordinary ability to connect with audiences through their song? Does the singer’s voice display or promise to leave a lasting imprint on their audiences, the film industry, or musical legacies?"
+   },
+   {
+    "name": "Innovation",
+    "q": "Does the singer’s performance in a song articulate an unrecognized zeitgeist? Alternatively, does their singing contribute to your appreciation of film music at large?"
+   },
+   {
+    "name": "Modularity",
+    "q": "Although used in a particular film, does the singer’s voice almost seem to be able to transcend it? Has their song demonstrated the ability to set a trend or go viral?"
+   }
+  ]
+ },
+ {
+  "category": "Best Playback Singer (Female)",
+  "criteria": [
+   {
+    "name": "Voice control and Technical Excellence",
+    "q": "Has the singer performed a song at the highest level of excellence? Have they demonstrated consistent and masterful control over their voice, timbre and modulations?"
+   },
+   {
+    "name": "Creativity and Overall Experience",
+    "q": "Did their performance in the film offer a powerful listening experience? Does their work inevitably raise the quality of the film and become memorable even beyond the film?"
+   },
+   {
+    "name": "Viewer Connectivity",
+    "q": "Has the singer shown an extraordinary ability to connect with audiences through their song? Does the singer’s voice display or promise to leave a lasting imprint on their audiences, the film industry, or musical legacies?"
+   },
+   {
+    "name": "Innovation",
+    "q": "Does the singer’s performance in a song articulate an unrecognized zeitgeist? Alternatively, does their singing contribute to your appreciation of film music at large?"
+   },
+   {
+    "name": "Modularity",
+    "q": "Although used in a particular film, does the singer’s voice almost seem to be able to transcend it? Has their song demonstrated the ability to set a trend or go viral?"
+   }
+  ]
+ },
+ {
+  "category": "Best Lyrics",
+  "criteria": [
+   {
+    "name": "Creativity and Originality",
+    "q": "Do the song’s words and composition stand apart from the other releases of the year , by breaking through clichés with a freshness of expression? Do the lyrics compel you with their artistic merit, poetic beauty, imagery, elegance, or verve? Are the compositionally and structurally superior?"
+   },
+   {
+    "name": "Emotional Resonance",
+    "q": "Do the lyrics elicit strong emotions? Whatever feelings they aim to evoke, are they effective and do they move listeners powerfully?"
+   },
+   {
+    "name": "Relevance and Depth",
+    "q": "Do the lyrics resonate with the narrative and enhance the storyline, while also adding new and universal depth to the song’s picturization?"
+   },
+   {
+    "name": "Longevity",
+    "q": "Do the lyrics have the potential to transcend a film and be remembered over time?"
+   },
+   {
+    "name": "Harmony",
+    "q": "Are the lyrics complemented by the rhythms and orchestrations present in the overall song, serving to highlight the lyrics?"
+   }
+  ]
+ },
+ {
+  "category": "Best Film on OTT",
+  "criteria": [
+   {
+    "name": "Creativity and Overall Experience",
+    "q": "Does the film offer a powerful viewing experience across all segments of the film, using the creative tools at the medium’s disposal? Whether the film adheres to conventional blockbuster storytelling modes or diverges from them, is its structure and style in consonance with its thematic priorities? Are these consistently conveyed to the viewer impactfully? Does the film display a strong internal logic through its overall creative vision?"
+   },
+   {
+    "name": "Compelling Storyline or Characterizations",
+    "q": "Are you drawn into the film’s world, whether to be entertained and/or to reflect upon an idea, a range of emotions, and aspects of lives and characters, by powerful and well-developed storylines? Are the themes of the film crafted into a powerful story? Are all the characters essayed in a manner that rings true to the story, providing the psychological arcs, emotional depths, or larger-than-life mass-oriented performativity demanded by their roles?"
+   },
+   {
+    "name": "Impactful Somatic/ Emotional Registers",
+    "q": "Where relevant, does the film’s use of music, dance, action, lyrics and other non-verbal affective and ambient elements strengthen its narrative or thematic preoccupations?"
+   },
+   {
+    "name": "Technical Excellence",
+    "q": "Do all the elements of filmmaking, including editing, cinematography, costuming, lighting, sound, music, dance, choreography, locations, sets and design work in tandem and at the highest level of excellence? Do they contribute to strengthen the film’s overall impact?"
+   },
+   {
+    "name": "Viewer Connectivity",
+    "q": "Has the film shown an extraordinary ability to connect with audiences through its themes, range of performances, and narrative or non-narrative techniques? This will apply differently to mainstream and independent films, but does the film display or promise to leave a lasting imprint on its audiences, the film industry, or cinema?"
+   },
+   {
+    "name": "Innovation",
+    "q": "Does the film articulate an unrecognised zeitgeist? Alternatively, does the film expand or contribute to your appreciation of the medium of filmmaking? Are there aspects of this film-making that you value greatly and would like to see represented more significantly in Indian or global cinema? Has it stood out as exceptional to you in relation to the other popular or independent films released this year?"
+   }
+  ]
+ },
+ {
+  "category": "Best Director on OTT",
+  "criteria": [
+   {
+    "name": "Personal Signature",
+    "q": "Does this film carry a distinctive and unique directorial perspective with its treatment of narrative, themes and characters in ways that leave an imprint on the material, allowing the film to transcend its plot and story?"
+   },
+   {
+    "name": "Originality and Stylistic Innovation",
+    "q": "In addition to offering well-crafted excellence, does the film surprise, extend, or introduce something new into cinema’s prevalent cultural and artistic vocabularies? Does it nudge well-worn genres, themes, and characters in new directions? Does the film convey a strength of underlying viewpoint that is refreshing or startling?"
+   },
+   {
+    "name": "Superlative Handling of Themes",
+    "q": "Does the director handle new or familiar themes in complex, nuanced, and in-depth ways, demonstrating the force of their input?"
+   },
+   {
+    "name": "Stylistic Cohesion",
+    "q": "Extending the director’s cinematic signature, do the film’s stylistic elements cohere together to build a powerful and impactful whole?"
+   },
+   {
+    "name": "Techniques and Collaborations",
+    "q": "In conjunction with the individuality of the film’s creative signature, does it convey directorial ability to draw out the best creative and technical work from the film’s team, ranging from its writers, actors, DOP, cinematographer , sound designers, casting crew, musicians, singers and choreographers? Does the team appear to deliver above and beyond their work with other filmmakers?"
+   }
+  ]
+ },
+ {
+  "category": "Best Actor (Male) on OTT",
+  "criteria": [
+   {
+    "name": "Authenticity",
+    "q": "Did the actor make all aspects of the character believable and credible? Whether the film’s premise is realistic or fantastical, does the actor convincingly inhabit the role and lift it to new levels of relatability?"
+   },
+   {
+    "name": "Depth and Range",
+    "q": "Does the actor give the character layers, texture, and depth? Is the actor able to deliver the film’s content powerfully, and provide arcs of transformation when demanded by the role, or nuances that allow audiences to forget that they are watching a performance?"
+   },
+   {
+    "name": "Control",
+    "q": "Does the actor show consistent and masterful control over their body, dialogue, voice, timbre and facial micro-expressions throughout the film, in ways that subsumes or integrates their persona with that of their character?"
+   },
+   {
+    "name": "Presence and Power",
+    "q": "Does the presence of an actor on screen put their character’s role into powerful focus, including in the sequences when they interact with other characters, environmental elements, action, and story? Do they leave a strong imprint on you and on the film’s audiences?"
+   },
+   {
+    "name": "Portrayal of Masculinity",
+    "q": "Although a character’s role is not written by the actor , it is interpreted by them. Recognition of the best male performance implicitly evaluates masculinity itself as a kind of performance, as delineated by the role and brought to life by actors. To what extent does the actor’s exploration of the role, whether positive or with negative shades, allow unexpected insights or create shifts in cultural conversations and expectations around masculinity, gender , and sexuality, in ways that you consider to be generative?"
+   }
+  ]
+ },
+ {
+  "category": "Best Actor (Female) on OTT",
+  "criteria": [
+   {
+    "name": "Authenticity",
+    "q": "Did the actor make all aspects of the character believable and credible? Whether the film’s premise is realistic or fantastical, does the actor convincingly inhabit the role and lift it to new levels of relatability?"
+   },
+   {
+    "name": "Depth and Range",
+    "q": "Does the actor give the character layers, texture, and depth? Is the actor able to deliver the film’s content powerfully, and provide arcs of transformation when demanded by the role, or nuances that allow audiences to forget that they are watching a performance?"
+   },
+   {
+    "name": "Control",
+    "q": "Does the actor show consistent and masterful control over their body, dialogue, voice, timbre and facial micro-expressions throughout the film, in ways that subsumes or integrates their persona with that of their character?"
+   },
+   {
+    "name": "Presence and Power",
+    "q": "Does the presence of an actor on screen put their character’s role into powerful focus, including in the sequences when they interact with other characters, environmental elements, action, and story? Do they leave a strong imprint on you and on the film’s audiences?"
+   },
+   {
+    "name": "Portrayal of Femininity",
+    "q": "Although a character’s role is not written by the actor , it is interpreted by them. Recognition of the best female performance implicitly evaluates femininity as performative act, as delineated by the role and brought to life by actors. To what extent does the actor’s exploration of the role, whether positive or with negative shades, allow unexpected insights or create shifts in cultural conversations and expectations around gender , womanhood, and sexuality in generative ways?"
+   }
+  ]
+ },
+ {
+  "category": "Best Script for OTT Film",
+  "criteria": [
+   {
+    "name": "Originality or Innovative Adaptation",
+    "q": "Does the script offer new content with strong pacing and structure? Do the storytelling techniques allow conventional themes to be presented in a new and compelling light? If the script is an adaptation (from another medium or language), does it demonstrate a high level of inventiveness and sensitivity in translating source content for a new form, platform, or audience?"
+   },
+   {
+    "name": "Compelling Characterizations",
+    "q": "Does the script draw you into the film’s world, whether to be entertained and/or to reflect upon an idea, a range of emotions, aspects of lives and characters, by powerful and well-developed storylines? Are all the characters essayed in a manner that rings true to the story?"
+   },
+   {
+    "name": "Language and Dialogue",
+    "q": "Does the language and dialogue writing match the storyline and setting? Is it evocative and memorable?"
+   },
+   {
+    "name": "Viewer Connectivity",
+    "q": "Has the film shown an extraordinary ability to connect with audiences? This will apply differently to mainstream and independent films as the base varies in scale, but does the script promise to leave a lasting imprint on its audiences, the film industry, or cinematic legacies in the present and future?"
+   },
+   {
+    "name": "Innovation",
+    "q": "Does the script articulate an unrecognized zeitgeist? Alternatively, does it contribute to your appreciation of the medium of film-making?"
+   }
+  ]
+ },
+ {
+  "category": "Best Editing",
+  "criteria": [
+   {
+    "name": "Integration and Cohesion",
+    "q": "Is the film’s editing crucial to drawing audiences into the film’s world? Are all aspects of the film—such as its action, drama, music and sound—given their momentum by the edits."
+   },
+   {
+    "name": "Technical Excellence",
+    "q": "Is the editing technically seamless? Are all elements of the film perfectly synchronized and paced? Do the edits match or enhance the film’s genre, style, and intent?"
+   },
+   {
+    "name": "Enhancing Drama or Themes",
+    "q": "Are edits a crucial building block for the emotional pauses, beats, and nuances portrayed by the actors or , in the case of experimental films, the film’s underlying ideas?"
+   },
+   {
+    "name": "Innovation",
+    "q": "Whether the film uses traditional narrative edits or non-narrative, disjunctive cuts, do the edits stitch them together in innovative and daring ways?"
+   },
+   {
+    "name": "Overall Viewing Experience",
+    "q": "Are the film’s edits an integral part of making the film a powerful viewing experience?"
+   }
+  ]
+ },
+ {
+  "category": "Best Sound Design",
+  "criteria": [
+   {
+    "name": "Clarity and Creative Balance",
+    "q": "Are all elements of sound, including dialogue, music, songs, background effects, integrated and layered with clarity? Do they offset and support each other to create an ideal blend for the film?"
+   },
+   {
+    "name": "Technical Expertise",
+    "q": "Is the sound design and mixing technically seamless? Are all elements of the film perfectly synchronized and paced?"
+   },
+   {
+    "name": "Immersive World Building",
+    "q": "As the sense of an environment’s realism, dimensions, or sense of sound and space are created through sound, does the film’s sound design excel in world building? Are audiences innovatively immersed in the film’s world though sound?"
+   },
+   {
+    "name": "Authentic Ambience",
+    "q": "Does the sound design vividly convey the time and place of the story? Does it convey the physical and emotional intensity of a scene to the audience?"
+   },
+   {
+    "name": "Storytelling Role",
+    "q": "Does the sound design help provide structure to the story and support it at critical plot points?"
+   }
+  ]
+ },
+ {
+  "category": "Best Cinematography",
+  "criteria": [
+   {
+    "name": "Spatial Composition and Framing",
+    "q": "Does the film’s cinematography offer a powerful viewing experience by supporting the look and mood of the story? Do the arrangement and framing of all elements, such as the film’s actors, foreground and background, convey the mood and significance of each scene powerfully and inventively?"
+   },
+   {
+    "name": "Lighting",
+    "q": "Is the use of light and shadow a seamless or striking part of the film’s overall impact? Is every scene perfectly lit, in ways that may either be invisible or eye-catching?"
+   },
+   {
+    "name": "Technical Excellence",
+    "q": "Does the film push the boundaries of the cinematic medium through its use of technically challenging shots, camera movement and spatial framing?"
+   },
+   {
+    "name": "Artistic Vision",
+    "q": "Does the film’s spatial design through camera placement, camera movement, and lighting display a strong sense of its overall creative vision? Are you drawn into the film’s world and its characters’ lives through its cinematography?"
+   },
+   {
+    "name": "Innovation",
+    "q": "Is the film’s cinematography strikingly novel, introducing viewers to new ways of experiencing space, movement and light in cinema?"
+   }
+  ]
+ },
+ {
+  "category": "Best Special Effects",
+  "criteria": [
+   {
+    "name": "Creativity and Integration",
+    "q": "Does the film’s use of special effects lead to a powerful viewing experience? Whether the film’s VFX adheres to conventional blockbuster storytelling modes or diverges from them, is it in consonance with the film’s thematic priorities? Are the special effects well integrated with the film’s story, themes, action and characters so that they feel essential rather than superfluous, making the film a unified creative vision?"
+   },
+   {
+    "name": "Complexity and Technical Excellence",
+    "q": "Does the film break new grounds by reaching novel levels of complexity in its special effects? Does it introduce a new technology, style, or trend with its adoption of ambitious new standards and scale of effects?"
+   },
+   {
+    "name": "Believability and Credibility",
+    "q": "Are the special effects appropriate to the film’s style, whether it is a realist, historical, fantasy, action, or musical film? Whether using physical or digital effects, is the overall artistic impression one of making them a credible and believable part of the film’s constructed world?"
+   },
+   {
+    "name": "Immersion",
+    "q": "In addition to being a credible part of the filmic world, does the film innovatively combine real and digital effects to fully immerse the audience in this world?"
+   }
+  ]
+ },
+ {
+  "category": "Best Production Design",
+  "criteria": [
+   {
+    "name": "World Building Excellence",
+    "q": "Does the film’s visual world uniquely convey its mood, themes, and plot points? Does it create a whole environment through camera, light, sound and sets that seems perfect to realize the film’s world?"
+   },
+   {
+    "name": "Believability and Accuracy",
+    "q": "Does the film’s realization of the story world seem fully believable and credible? Whether the film’s premise is realistic, historical or fantastical, does the architecture of the set, costume, props and all related detail give it complete believability and relatability?"
+   },
+   {
+    "name": "Technical Excellence and Integration",
+    "q": "Do all the elements of filmmaking, including locations, sets and design work in tandem and at the highest level of excellence? Do they contribute to strengthen the film’s overall impact? Are the production elements superbly integrated with the film’s cinematography?"
+   },
+   {
+    "name": "Story, Character or Symbolic Enhancement",
+    "q": "Does the film’s world serve as a powerful storytelling device or highlight the film’s themes and symbols through its use of sets, color , props, costumes."
+   },
+   {
+    "name": "Creativity and Originality",
+    "q": "Does the film imagine and realize worlds that have not been seen before, or that are visualized in unexpected ways? Is there a striking sense of creativity and originality in the film’s imagination of its story worlds?"
+   }
+  ]
+ },
+ {
+  "category": "Best Choreography",
+  "criteria": [
+   {
+    "name": "Creative Integration and Overall Experience",
+    "q": "Does the film’s choreography offer a powerful viewing experience by integrating the vocabulary of movement and spatial design with all key aspects of the film? Is it in sync with the film’s key themes, character arcs and dramatic storylines? Does it display a strong internal logic through its overall creative vision?"
+   },
+   {
+    "name": "Technical Excellence and Physical/Emotional Impact",
+    "q": "Are all aspects of the actors, dancers and camera movement choreographed in technically superior ways? Do they work together fluidly and do they collectively enhance the emotional and tactile impact of the film?"
+   },
+   {
+    "name": "Innovation",
+    "q": "Does the film’s choreography present novel moves, blending genres, styles, designs in ways not seen before? Does the film’s choreography contribute to your appreciation of the medium of filmmaking?"
+   },
+   {
+    "name": "Viewer Connectivity",
+    "q": "Has the film’s choreography shown an extraordinary ability to connect with audiences through its range of performances? This will apply differently to mainstream and independent films as the base varies in scale, but does it promise to leave a lasting imprint on its audiences, the film industry, or cinematic legacies in the present and future?"
+   },
+   {
+    "name": "Modularity",
+    "q": "Does the choreography, particularly dance choreography, have an appeal that allows it to be adopted and circulated outside of the film, by setting a trend or going viral?"
+   }
+  ]
+ },
+ {
+  "category": "Best Action",
+  "criteria": [
+   {
+    "name": "Creative Design and Overall Experience",
+    "q": "Does the film’s action sequences offer a powerful viewing experience using all the creative tools at the medium’s disposal? Is the action integrated superlatively with edits, camera movements, set design and stunt choreography to elicit the optimal impact? Do the action sequences work with the film’s overall creative vision?"
+   },
+   {
+    "name": "Technical Excellence and Innovation",
+    "q": "Do all the elements of action sequences, for example the fight choreography, spatial design, VFX, stunts and innovative camera rigs, point to new standards in technical excellence in Indian cinema? Do they push the actors’ performances and technologies to new frontiers? Did the risks taken adhere to safety standards in their production?"
+   },
+   {
+    "name": "Compelling Storyline or Characterizations",
+    "q": "Is the film’s action used to further the craft of telling a powerful story? Does the action aid and heighten the dramatic tension within the narrative structure? Does it help with characterization? The action may be spectacular , but does it also ring true to the story, providing either the psychological arcs, emotional depths, or larger-than-life mass-oriented performativity demanded by the film?"
+   },
+   {
+    "name": "Viewer Connectivity",
+    "q": "Have the film’s action sequences shown an extraordinary ability to connect with audiences through its range of performances? Does it promise to leave a lasting imprint on its audiences, the film industry, or cinematic legacies in the present and future? Does it have the potential to go viral?"
+   }
+  ]
+ },
+ {
+  "category": "Best Costume",
+  "criteria": [
+   {
+    "name": "Creative Integration and Overall Experience",
+    "q": "Does the film’s costume offer a powerful viewing experience across all segments of the film? Are the costumes in strong alignment with the films characters, storyline, setting, symbolism, themes and action? Are these consistently conveyed to the viewer impactfully and innovatively? Do the costumes of the film display the film’s strong internal logic and overall creative vision?"
+   },
+   {
+    "name": "Authenticity",
+    "q": "Do the costumes display the creator’s depth of research and complexity of understanding into a film’s setting, themes and characters? Do the costumes bring certain periods, regions, cultural contexts, character arcs or ideas alive, through attire, fabric and cut?"
+   },
+   {
+    "name": "Emotional and Character Resonance",
+    "q": "Does the presentation of characters and their transformations manifest itself through costumes, making it one of the most memorable aspects of the film? Are the costumes an important part of how the film builds characters, emotions, symbolism or realism, and environments?"
+   },
+   {
+    "name": "Aesthetic and Technical Excellence",
+    "q": "Do the film’s costumes set new standards of technical and artistic excellence, in terms of its craftsmanship, tailoring, production methods and perfect execution?"
+   },
+   {
+    "name": "Viewer Impact",
+    "q": "Do the costumes draw viewers powerfully into the film’s world? Are the costumes a key aspect of the film’s impact? Are the film’s costumes likely to set new fashion trends?"
+   }
+  ]
+ },
+ {
+  "category": "Best Hairstyling & Makeup",
+  "criteria": [
+   {
+    "name": "Creative Integration and Overall Experience",
+    "q": "Does the hairstyling and make -up of the film’s primary characters offer a powerful viewing experience across all segments of the film? Are the hairstyles and make-up in strong alignment with the films characters, storyline, setting, symbolism, themes and action? Are these consistently conveyed to the viewer impactfully and innovatively? Does the look and feel created by the hairstyle & make-up team display the film’s strong internal logic and overall creative vision?"
+   },
+   {
+    "name": "Authenticity",
+    "q": "Does the hairstyle & make-up display the creator’s depth of research and complexity of understanding into a film’s setting, themes and characters? Does it bring certain periods, regions, cultural contexts, character arcs or ideas alive, through hairstyle and make-up?"
+   },
+   {
+    "name": "Emotional and Character Resonance",
+    "q": "Does the presentation of characters and their transformations manifest itself through hairstyle & make-up, making it one of the most memorable aspects of the film? Is it an important part of how the film builds characters, emotions, symbolism or realism, and environments?"
+   },
+   {
+    "name": "Aesthetic and Technical Excellence",
+    "q": "Does the hairstyling and make-up of characters set new standards of technical and artistic excellence, in terms of its craftsmanship and perfect execution?"
+   },
+   {
+    "name": "Viewer Impact",
+    "q": "Does the hairstyle and make-up of the characters draw viewers powerfully into the film’s world? Are they a key aspect of the film’s impact? Is the look created for characters in the film likely to set new fashion trends?"
+   }
+  ]
+ },
+ {
+  "category": "Best Film For Gender Sensitivity",
+  "criteria": [
+   {
+    "name": "Creativity and Overall Experience",
+    "q": "Does the film offer a powerful viewing experience across all segments of the film, using the creative tools at the medium’s disposal? Whether the film adheres to conventional blockbuster storytelling modes or diverges from them, is its structure and style in consonance with its thematic priorities? Are these consistently conveyed to the viewer impactfully? Does the film display a strong internal logic through its overall creative vision?"
+   },
+   {
+    "name": "Compelling Storyline or Characterizations",
+    "q": "Are you drawn into the film’s world, whether to be entertained and/or to reflect upon an idea, a range of emotions, and aspects of lives and characters, by powerful and well-developed storylines? Are the themes of the film crafted into a powerful story? Are all the characters essayed in a manner that rings true to the story, providing the psychological arcs, emotional depths, or larger-than-life mass-oriented performativity demanded by their roles?"
+   },
+   {
+    "name": "Impactful Somatic/ Emotional Registers",
+    "q": "Where relevant, does the film’s use of music, dance, action, lyrics and other non-verbal affective and ambient elements strengthen its narrative or thematic preoccupations?"
+   },
+   {
+    "name": "Technical Excellence",
+    "q": "Do all the elements of filmmaking, including editing, cinematography, costuming, lighting, sound, music, dance, choreography, locations, sets and design work in tandem and at the highest level of excellence? Do they contribute to strengthen the film’s overall impact?"
+   },
+   {
+    "name": "Viewer Connectivity",
+    "q": "Has the film shown an extraordinary ability to connect with audiences through its themes, range of performances, and narrative or non-narrative techniques? This will apply differently to mainstream and independent films, but does the film display or promise to leave a lasting imprint on its audiences, the film industry, or cinema?"
+   },
+   {
+    "name": "Innovation",
+    "q": "Does the film articulate an unrecognized zeitgeist? Alternatively, does the film expand or contribute to your appreciation of the medium of filmmaking?"
+   },
+   {
+    "name": "Gender Sensitivity",
+    "q": "Is the film’s primary and intentional focus and its overall effect to alert and sensitize viewers to the expectations attached to being female, male, non- binary and/or LGBTQ+ Does the film make viewers query or dislodge systems and positions that impose (explicit or subtle) restrictions and oppressions on people exclusively because of their gender identity or identification."
+   }
+  ]
+ },
+ {
+  "category": "Best Film Writing (Story & Screenplay)",
+  "criteria": [
+   {
+    "name": "Plot and Characterizations",
+    "q": "Are the film’s main themes crafted into an original and powerful story? Does the story have a strong or unusual plot? Do the story and screenplay draw you into the film’s world, whether to be entertained and/or to reflect upon an idea, a range of emotions, aspects of lives and characters, through powerful and well‑developed storylines? Are all the characters fleshed out and essayed in a manner that rings true to the story?"
+   },
+   {
+    "name": "Overall Experience",
+    "q": "Whether a film adheres to conventional blockbuster storytelling modes or diverges from them, do you leave the film viewing experience with a sense of the innovation, nuances and refreshing quality of its narrative?"
+   },
+   {
+    "name": "Innovation",
+    "q": "Does the film’s story and screenplay articulate an unrecognized national, social, or cultural zeitgeist? Alternatively, does the film contribute to your appreciation of the importance of film as a storytelling medium and the medium of filmmaking?"
+   },
+   {
+    "name": "Viewer Connectivity",
+    "q": "Has the film’s story and screenplay shown an extraordinary ability to connect with audiences? This will apply differently to mainstream and independent films as the base varies in scale, but does the film promise to leave a lasting imprint on its audiences, the film industry, or cinematic legacies in the present and future?"
+   },
+   {
+    "name": "Integration",
+    "q": "Is the story a key unifying force for the film’s diverse elements? Are all other aspects of filmmaking, such as editing, cinematography, costuming, lighting, sound, music, dance, choreography, locations, sets and design, moved by the force of the film’s story working as their main directive?"
+   },
+   {
+    "name": "Originality or Innovative Adaptation",
+    "q": "Does the screenplay offer new content with strong pacing and structure? Do the storytelling techniques allow conventional themes to be presenting in a new and compelling light? If the screenplay is an adaptation (from another medium or language), does it demonstrate a high level of inventiveness and sensitivity in translating source content for a new form, platform, or audience?"
+   },
+   {
+    "name": "Language and Dialogue",
+    "q": "Does the language and dialogue writing match the storyline and setting? Is it evocative and memorable?"
+   }
+  ]
+ }
+]

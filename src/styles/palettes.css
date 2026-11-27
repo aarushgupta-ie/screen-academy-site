@@ -1,0 +1,20 @@
+/* ================= Site palette: Ivory & Burgundy ================= */
+html{--art-bg:#4a1419;--art-glow:#8a2a2e;--art-strip:#36100f;--art-ring:#f2c9bd;--art-beam:#fff3e6}
+.page-hero,.nf{background:linear-gradient(135deg,#4f161c 0%,#6e1f26 100%)}
+.sect-dark,.dark-card{background:#5a1a20}
+.hc,.hc-art{background:#4a1419}
+.footer{background:#3a1015}
+.poster{background:radial-gradient(120% 90% at 85% 0%,#8a2a2e 0%,#5a1a20 55%,#3f1216 100%)}
+.upcoming{background:#f3ebe1;color:var(--ink);border-bottom:1px solid #e4d8ca}
+.upcoming .eyebrow{color:var(--red-text)}
+.up-label{border-right-color:#ddcfbf}
+.up-all{color:var(--muted)}
+.up-row{border-left-color:#e2d6c8}
+.up-tag{color:var(--red-text)}
+.up-title-link{color:var(--ink);border-bottom-color:rgba(36,32,37,.3)}
+.up-when{color:var(--muted)}
+@media(max-width:900px){.up-row{border-top-color:#e2d6c8}}
+.sticky-cta{background:#fffdf9;color:var(--ink);border:1px solid #e4d8ca}
+.sticky-cta-text{color:var(--ink)}
+.media-badge{background:#fffdf9!important;color:var(--ink)!important}
+
