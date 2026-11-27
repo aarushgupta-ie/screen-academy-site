@@ -7,6 +7,8 @@
  */
 
 // ---- Settings you can change ----
+// ID of the enquiries Google Sheet: the long code in its address, between /d/ and /edit.
+const SHEET_ID = '1jr2hehvovcv2p72lIwSGOeffEserIYxPXfvtdYChMJs';
 const SHEET_NAME = 'Enquiries';           // tab the rows are written to (created if missing)
 const NOTIFY_EMAIL = '';                  // e.g. 'enquiries@yourdomain.org' – leave '' to turn off email alerts
 const ALLOWED_TYPES = [
@@ -57,7 +59,7 @@ function doPost(e) {
         subject: 'New website enquiry: ' + type + ' – ' + name,
         body: 'Type: ' + type + '\nName: ' + name + '\nEmail: ' + email + '\nPhone: ' + (p.phone || '-') +
           '\nOrganisation: ' + (p.organisation || '-') + '\n\n' + message + (extras ? '\n\n' + extras : '') +
-          '\n\nAll enquiries: ' + SpreadsheetApp.getActive().getUrl(),
+          '\n\nAll enquiries: ' + SpreadsheetApp.openById(SHEET_ID).getUrl(),
       });
     }
     return json({ ok: true });
@@ -73,7 +75,7 @@ function doGet() {
 }
 
 function getSheet() {
-  const ss = SpreadsheetApp.getActive();
+  const ss = SpreadsheetApp.openById(SHEET_ID);
   let sheet = ss.getSheetByName(SHEET_NAME);
   if (!sheet) sheet = ss.insertSheet(SHEET_NAME);
   if (sheet.getLastRow() === 0) {
@@ -90,4 +92,10 @@ function safeCell(v) { return typeof v === 'string' && /^[=+\-@]/.test(v) ? "'" 
 function label(k) { return k.replace(/([A-Z])/g, ' $1').replace(/^./, function (c) { return c.toUpperCase(); }); }
 function json(obj) {
   return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
+}
+
+// Run this once from the editor to check the script can write to the Sheet.
+function setupCheck() {
+  const sheet = getSheet();
+  console.log('OK: can write to ' + sheet.getParent().getName() + ' / ' + sheet.getName());
 }

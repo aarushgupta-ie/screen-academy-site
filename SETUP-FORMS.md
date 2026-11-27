@@ -10,7 +10,7 @@ You can also get an email for each one. It takes about 10 minutes and is free.
 
 ## 2. Add the script
 1. In the Sheet, open **Extensions → Apps Script**.
-2. Delete the sample code, then paste in the whole of `apps-script/Code.gs` from this project.
+2. Delete the sample code, then paste in the whole of `apps-script/Code.gs` from this project, and set `SHEET_ID` to your Sheet's ID (the long code in its address between `/d/` and `/edit`).
 3. Optional: set `NOTIFY_EMAIL` near the top to the inbox that should get an email for each enquiry,
    for example `const NOTIFY_EMAIL = 'enquiries@yourdomain.org';`
 4. Click **Save** (the disk icon) and name the project **Website enquiries**.
