@@ -65,3 +65,35 @@
 .form.was-validated :invalid:not(fieldset){border-color:var(--red);background:#fffafa}
 .form.was-validated .checkboxline input:invalid{outline:2px solid var(--red);outline-offset:2px}
 .form [data-submit][disabled]{opacity:.7;cursor:progress}
+/* ---- media embeds ---- */
+.media-frame{max-width:900px;margin:0 auto}
+.yt-wrap{position:relative;aspect-ratio:16/9;border-radius:11px;overflow:hidden;background:#111}
+.yt-wrap iframe,.yt-facade{position:absolute;inset:0;width:100%;height:100%;border:0}
+.yt-facade{background-size:cover;background-position:center;cursor:pointer;padding:0}
+.yt-facade::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.18);transition:background .2s}
+.yt-facade:hover::after{background:rgba(0,0,0,.05)}
+.yt-play{position:absolute;left:50%;top:50%;width:72px;height:50px;transform:translate(-50%,-50%);background:var(--red);border-radius:14px;z-index:1}
+.yt-play::after{content:"";position:absolute;left:29px;top:15px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}
+.media-link{margin:10px 0 0;font-size:13px}
+.ig-wrap{max-width:480px;margin:0 auto;border-radius:11px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.ig-wrap iframe{display:block;width:100%;height:620px;border:0}
+.media-frame-ig .media-link{text-align:center}
+.video-card h3{font-family:Georgia,serif;font-weight:400;font-size:22px;margin:14px 0 2px}
+.video-card p{color:var(--muted);font-size:13px;margin:0}
+.media-badge{left:auto!important;right:12px;background:#241d22!important;color:#fff!important}
+@media(max-width:760px){.ig-wrap iframe{height:560px}}
+/* ---- members + clickable events ---- */
+.member-photo{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;filter:grayscale(1)}
+.member-compact .card-photo{aspect-ratio:1/1;overflow:hidden}
+.member-portrait .member-photo{aspect-ratio:4/5}
+.member-role{font-size:15px;color:var(--muted);margin:-4px 0 18px}
+.member-bio p{line-height:1.75;margin:0 0 14px}
+.card-clickable{position:relative}
+.card-clickable .card-link{color:inherit;text-decoration:none}
+.card-clickable .card-link::after{content:"";position:absolute;inset:0;z-index:1}
+.card-clickable:hover h3{text-decoration:underline}
+.event-links{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.event-links li{padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.event-links a{font-weight:700}
+.event-links{grid-template-columns:minmax(0,1fr)}.event-links li{min-width:0;overflow-wrap:anywhere}.split>*>.profile-detail,.profile-detail>*{min-width:0}
+.event-links .simple-link{white-space:normal;display:inline;overflow-wrap:anywhere}
