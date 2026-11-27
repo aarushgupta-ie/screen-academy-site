@@ -274,3 +274,46 @@ dl dd{min-width:0;overflow-wrap:anywhere}dl dd .simple-link{white-space:normal;d
 .art-go .art-layer-1,.art-go .art-layer-2,.art-go .art-layer-3{display:inline}
 @media (prefers-reduced-motion:no-preference){ html:not(.art-go) .art-layer-0{animation:none;opacity:1} }
 .art-grain{display:none}
+/* ================= Carousel on phones ================= */
+@media(max-width:760px){
+ .hc{height:auto;min-height:560px;height:min(78svh,640px)}
+ .hc-text{justify-content:flex-end;padding:28px 20px 64px;max-width:none}
+ .hc-text h1,.hc-text .hc-h{font-size:clamp(34px,9.6vw,44px);margin:12px 0 14px;line-height:1.06}
+ .hc-text p{font-size:15px;line-height:1.6;margin-bottom:20px}
+ .hc-text .btn-row{gap:10px}
+ .hc-text .btn{padding:12px 16px;font-size:13px}
+ .hc-dots{left:20px;bottom:18px}
+ /* art slide: artwork becomes a quiet backdrop */
+ .hc-art .art-svg{opacity:.5}
+ .hc-art::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(74,20,25,.15) 0%,rgba(74,20,25,.78) 38%,rgba(74,20,25,.95) 62%,#4a1419 100%)}
+ .art-points{display:none}
+}
+@media(max-width:380px){ .hc-text h1,.hc-text .hc-h{font-size:32px} .hc-text p{font-size:14px} }
+@media(max-width:760px){
+ /* show the artwork's right-hand side (where the art lives) in the top part of the slide */
+ .hc-art .art-svg{left:auto;right:0;top:0;height:62%;width:auto;aspect-ratio:16/9;opacity:.9}
+ .hc-art::before{background:linear-gradient(180deg,rgba(74,20,25,0) 0%,rgba(74,20,25,.15) 30%,rgba(74,20,25,.85) 52%,#4a1419 64%,#4a1419 100%)}
+}
+@media(max-width:380px){
+ .hc-text .btn-row{flex-wrap:nowrap;gap:8px}
+ .hc-text .btn{padding:11px 12px;font-size:12px;white-space:nowrap}
+}
+/* tablets: same stacked art slide as phones */
+@media(min-width:761px) and (max-width:1100px){
+ .hc{height:680px}
+ .hc-text{justify-content:flex-end;padding:40px 48px 76px;max-width:760px}
+ .hc-dots{left:48px;bottom:26px}
+ .hc-art .art-svg{left:auto;right:0;top:0;height:66%;width:auto;aspect-ratio:16/9;opacity:.95}
+ .hc-art::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(74,20,25,0) 0%,rgba(74,20,25,.12) 34%,rgba(74,20,25,.85) 56%,#4a1419 68%,#4a1419 100%)}
+ .hc-art .art-points{display:none}
+ .hc-slide::after{background:linear-gradient(180deg,rgba(22,17,19,.25) 0%,rgba(22,17,19,.6) 50%,rgba(22,17,19,.9) 100%)}
+}
+@media(min-width:1101px){
+ .hc-art::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#4a1419 0%,rgba(74,20,25,.92) 36%,rgba(74,20,25,.35) 52%,rgba(74,20,25,0) 62%)}
+}
+@media(min-width:1101px){
+ .art-text{max-width:600px}
+ .art-text p{max-width:520px}
+ .hc-art::before{background:linear-gradient(90deg,#4a1419 0%,rgba(74,20,25,.95) 44%,rgba(74,20,25,.5) 56%,rgba(74,20,25,0) 68%)}
+}
+@media(min-width:1101px) and (max-width:1440px){ .hc-art .art-svg{left:auto;right:-6%;width:112%} }
