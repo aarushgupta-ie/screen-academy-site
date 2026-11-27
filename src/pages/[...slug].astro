@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import { setRoute, output, fellows, members, filmEvents, masterclasses, news } from '../lib/site.js';
+
+export function getStaticPaths() {
+  // internal route -> public URL slug
+  const pages = ['home', 'about', 'fellowship', 'fellows', 'institutes', 'programmes', 'filmclub',
+    'masterclasses', 'members', 'awards', 'patrons', 'impact', 'news', 'contact', 'guide', 'wireframes', 'privacy', 'sitemap', 'thank-you'];
+  const slugFor = (r: string) => (r === 'home' ? undefined : r === 'patrons' ? 'become-a-patron' : r);
+  const routes = [
+    ...pages,
+    ...fellows.map((f: any) => `fellow/${f.id}`),
+    ...members.map((m: any) => `member/${m.id}`),
+    ...[...filmEvents, ...masterclasses].map((e: any) => `event/${e.id}`),
+    ...news.map((a: any) => `news/${a.id}`),
+  ];
+  return [...new Set(routes)].map((route) => ({ params: { slug: slugFor(route) }, props: { route } }));
+}
+
+const { route } = Astro.props;
+setRoute(route);
+const body = output(route);
+---
+<Base route={route} body={body} noindex={route === 'thank-you'} />

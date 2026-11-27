@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/partnerships", "destination": "/become-a-patron", "permanent": true },
+    { "source": "/patrons", "destination": "/become-a-patron", "permanent": true }
+  ]
+}

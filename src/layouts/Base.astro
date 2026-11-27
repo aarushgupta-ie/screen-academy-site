@@ -1,0 +1,39 @@
+---
+import '../styles/site.css';
+import { setRoute, header, footer, searchOverlay, dialog, NAMES, crumbTrail, stickyCta, href } from '../lib/site.js';
+
+interface Props { route: string; body: string; title?: string; description?: string; noindex?: boolean }
+const { route, body, title, description, noindex = false } = Astro.props;
+
+setRoute(route);
+const page = route.split('/')[0];
+const trailForTitle = crumbTrail();
+const pageTitle = title ?? (page === 'home'
+  ? 'SCREEN Academy | Nurturing the next generation of Indian filmmakers'
+  : `${trailForTitle.at(-1)?.name ?? NAMES[page] ?? 'SCREEN Academy'} | SCREEN Academy`);
+const pageDescription = description ?? 'SCREEN Academy, an initiative of IE Screen Foundation, supports emerging Indian filmmakers through fellowships, masterclasses, Film Club and industry mentorship.';
+const trail = crumbTrail();
+const site = (Astro.site?.toString() ?? 'https://screen-academy.org/').replace(/\/$/, '');
+const crumbLd = trail.length ? JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: trail.map((c: any, i: number) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: site + href(c.path) })) }) : null;
+const shell = header() + `<main id="main-content">` + body + `</main>` + footer() + stickyCta() + searchOverlay() + dialog() + `<div class="toast" id="toast" aria-live="polite" role="status"></div>`;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#faf8f4" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    {noindex && <meta name="robots" content="noindex" />}
+    {crumbLd && <script type="application/ld+json" set:html={crumbLd} />}
+    <link rel="icon" type="image/png" href="/favicon.png" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div id="app" set:html={shell} />
+    <script>
+      import '../lib/client.js';
+    </script>
+  </body>
+</html>
