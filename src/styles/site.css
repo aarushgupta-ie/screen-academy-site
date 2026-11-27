@@ -123,3 +123,21 @@ a.kpi-link:hover span{text-decoration:underline}
 .visual .poster{min-height:420px;border-radius:11px}
 .event-links:empty{display:none}
 dl dd{min-width:0;overflow-wrap:anywhere}dl dd .simple-link{white-space:normal;display:inline}
+/* ---- patron cards: equal height, centred, same logo box ---- */
+.patron-grid{align-items:stretch}
+.patron-card{justify-content:center;gap:12px;min-height:300px}
+.patron-card img{display:block;width:auto;max-width:min(260px,100%);height:150px;max-height:150px;object-fit:contain;margin:0 auto 6px}
+/* ---- listing toolbars (members, masterclasses, film club) ---- */
+.listing-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.listing-toolbar .field{flex:1 1 260px;min-width:0;height:48px;padding:0 16px;font-size:14px;border:1px solid #d6cfc6;border-radius:8px;background:#fff}
+.listing-toolbar .select{flex:0 0 220px;width:220px;min-width:0;height:48px;min-height:48px;padding:0 44px 0 16px;font-size:14px;border-radius:8px;-webkit-appearance:none;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23242025' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 16px center;cursor:pointer}
+.listing-toolbar .result-count{flex:0 0 auto;margin-left:auto;font-size:13px;white-space:nowrap;align-self:center}
+@media(max-width:760px){.listing-toolbar .field,.listing-toolbar .select{flex:1 1 100%;width:100%}.listing-toolbar .result-count{margin-left:0}}
+/* ---- cookie consent ---- */
+.consent{position:fixed;left:22px;bottom:22px;z-index:60;max-width:420px;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 40px rgba(20,14,16,.22);padding:20px 22px}
+.consent[hidden]{display:none}
+.consent p{margin:0 0 14px;font-size:13px;line-height:1.55}
+.consent a{color:var(--red)}
+.consent-actions{display:flex;gap:10px;justify-content:flex-end}
+.consent-actions .btn{padding:10px 18px;font-size:12px}
+@media(max-width:760px){.consent{left:12px;right:12px;bottom:76px;max-width:none}}

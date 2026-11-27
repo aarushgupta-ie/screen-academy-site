@@ -1,41 +1,101 @@
 ---
 import '../styles/site.css';
-import { setRoute, header, footer, searchOverlay, dialog, NAMES, crumbTrail, stickyCta, href } from '../lib/site.js';
+import { setRoute, header, footer, searchOverlay, dialog, NAMES, crumbTrail, stickyCta, href, pageMeta } from '../lib/site.js';
 
 interface Props { route: string; body: string; title?: string; description?: string; noindex?: boolean }
 const { route, body, title, description, noindex = false } = Astro.props;
 
 setRoute(route);
 const page = route.split('/')[0];
-const trailForTitle = crumbTrail();
-const pageTitle = title ?? (page === 'home'
-  ? 'SCREEN Academy | Nurturing the next generation of Indian filmmakers'
-  : `${trailForTitle.at(-1)?.name ?? NAMES[page] ?? 'SCREEN Academy'} | SCREEN Academy`);
-const pageDescription = description ?? 'SCREEN Academy, an initiative of IE Screen Foundation, supports emerging Indian filmmakers through fellowships, masterclasses, Film Club and industry mentorship.';
 const trail = crumbTrail();
-const site = (Astro.site?.toString() ?? 'https://screen-academy.org/').replace(/\/$/, '');
-const crumbLd = trail.length ? JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: trail.map((c: any, i: number) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: site + href(c.path) })) }) : null;
+const meta = pageMeta();
+const pageTitle = title ?? (page === 'home'
+  ? 'SCREEN Academy | Nurturing India’s next filmmakers'
+  : (meta.title && meta.title.includes('SCREEN') ? meta.title : `${meta.title ?? trail.at(-1)?.name ?? NAMES[page] ?? 'SCREEN Academy'} | SCREEN Academy`));
+const pageDescription = description ?? meta.description;
+
+const site = (Astro.site?.toString() ?? 'https://screen-academy-site.vercel.app/').replace(/\/$/, '');
+const abs = (u: string) => (/^https?:/.test(u) ? u : site + u);
+const canonical = route === '404' ? null : site + (route === 'home' ? '/' : href(route.split('?')[0]));
+const ogImage = abs(meta.image);
+const gaId = import.meta.env.PUBLIC_GA4_ID || '';
+
+const crumbLd = trail.length ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: trail.map((c: any, i: number) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: site + href(c.path) })) } : null;
+const orgLd = page === 'home' ? {
+  '@context': 'https://schema.org', '@type': 'EducationalOrganization', name: 'SCREEN Academy', url: site + '/',
+  logo: site + '/icon-512.png', image: site + '/og-default.jpg',
+  description: 'SCREEN Academy, an initiative of IE Screen Foundation, supports emerging Indian filmmakers through fellowships, masterclasses, the SCREEN Film Club and industry mentorship.',
+  parentOrganization: { '@type': 'Organization', name: 'The Indian Express Group', url: 'https://indianexpress.com/' },
+  sameAs: ['https://www.instagram.com/screenfilmclub/', 'https://www.youtube.com/@screenawards', 'https://indianexpress.com/screen-awards'],
+  address: { '@type': 'PostalAddress', addressLocality: 'Mumbai', addressCountry: 'IN' },
+} : null;
+const siteLd = page === 'home' ? { '@context': 'https://schema.org', '@type': 'WebSite', name: 'SCREEN Academy', url: site + '/' } : null;
+const itemLd = meta.ld ? { ...meta.ld, image: meta.ld.image ? abs(meta.ld.image) : undefined, url: canonical ?? undefined } : null;
+const ldBlocks = [orgLd, siteLd, crumbLd, itemLd].filter(Boolean).map((o) => JSON.stringify(o));
+
 const shell = header() + `<main id="main-content">` + body + `</main>` + footer() + stickyCta() + searchOverlay() + dialog() + `<div class="toast" id="toast" aria-live="polite" role="status"></div>`;
 ---
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#faf8f4" />
     <title>{pageTitle}</title>
     <meta name="description" content={pageDescription} />
-    {noindex && <meta name="robots" content="noindex" />}
-    {crumbLd && <script type="application/ld+json" set:html={crumbLd} />}
+    {noindex ? <meta name="robots" content="noindex, follow" /> : <meta name="robots" content="index, follow, max-image-preview:large" />}
+    {canonical && <link rel="canonical" href={canonical} />}
+
+    <meta property="og:site_name" content="SCREEN Academy" />
+    <meta property="og:type" content={meta.type} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    {canonical && <meta property="og:url" content={canonical} />}
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:alt" content={pageTitle} />
+    <meta property="og:locale" content="en_IN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImage} />
+
+    {ldBlocks.map((j) => <script type="application/ld+json" set:html={j} />)}
+
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    {gaId && (
+      <script is:inline define:vars={{ gaId }}>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        window.gtag = gtag;
+        // Google Consent Mode v2: nothing is stored until the visitor agrees.
+        var stored = null; try { stored = localStorage.getItem('sa-consent'); } catch (e) {}
+        var granted = stored === 'granted';
+        gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: granted ? 'granted' : 'denied', wait_for_update: 500 });
+        gtag('js', new Date());
+        gtag('config', gaId, { anonymize_ip: true });
+        window.__GA_ID = gaId;
+        var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId; document.head.appendChild(s);
+      </script>
+    )}
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div id="app" set:html={shell} />
+    {gaId && (
+      <div class="consent" id="consent" role="dialog" aria-live="polite" aria-label="Cookie preferences" hidden>
+        <p>We use analytics cookies to understand how people use this site, so we can improve it. Read our <a href="/privacy">privacy policy</a>.</p>
+        <div class="consent-actions">
+          <button type="button" class="btn btn-soft" data-consent="denied">Decline</button>
+          <button type="button" class="btn btn-red" data-consent="granted">Accept</button>
+        </div>
+      </div>
+    )}
     <script>
       import '../lib/client.js';
     </script>
