@@ -97,3 +97,20 @@
 .event-links a{font-weight:700}
 .event-links{grid-template-columns:minmax(0,1fr)}.event-links li{min-width:0;overflow-wrap:anywhere}.split>*>.profile-detail,.profile-detail>*{min-width:0}
 .event-links .simple-link{white-space:normal;display:inline;overflow-wrap:anywhere}
+/* ---- clickable patrons + institute names ---- */
+a.patron-card{color:inherit;text-decoration:none;transition:border-color .2s,box-shadow .2s,transform .2s}
+a.patron-card:hover{border-color:#cdbfb6;box-shadow:0 10px 28px rgba(40,29,32,.10);transform:translateY(-2px)}
+.patron-card img{width:100%;max-width:230px;max-height:120px;height:auto;object-fit:contain}
+.patron-visit{font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:var(--red)}
+.patron-feature{display:flex;flex-direction:column;align-items:center;gap:14px;background:#fff;padding:45px;text-align:center;border:0;color:inherit;text-decoration:none}
+.patron-feature img{width:100%;max-width:300px;height:auto}
+.patron-feature-label{font-family:Georgia,serif;color:#281d20;font-size:20px;margin:6px 0 0}
+.patron-feature:hover .patron-visit{text-decoration:underline}
+.card-ext{color:inherit;text-decoration:none;border-bottom:1px solid transparent}
+.card-ext:hover{border-bottom-color:currentColor}
+a.kpi-link{color:inherit;text-decoration:none;transition:box-shadow .2s,transform .2s}
+a.kpi-link:hover{box-shadow:0 10px 26px rgba(40,29,32,.10);transform:translateY(-2px)}
+a.kpi-link:hover span{text-decoration:underline}
+.inline-link{color:var(--red);text-decoration:none;border-bottom:1px solid rgba(217,40,40,.35)}
+.inline-link:hover{border-bottom-color:var(--red)}
+.sect-dark .inline-link,.upcoming .inline-link,.dark-card .inline-link{color:#fff;border-bottom-color:rgba(255,255,255,.5)}
