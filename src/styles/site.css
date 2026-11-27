@@ -317,3 +317,5 @@ dl dd{min-width:0;overflow-wrap:anywhere}dl dd .simple-link{white-space:normal;d
  .hc-art::before{background:linear-gradient(90deg,#4a1419 0%,rgba(74,20,25,.95) 44%,rgba(74,20,25,.5) 56%,rgba(74,20,25,0) 68%)}
 }
 @media(min-width:1101px) and (max-width:1440px){ .hc-art .art-svg{left:auto;right:-6%;width:112%} }
+@media(min-width:1101px){ .hc{height:680px} .hc-text{padding-bottom:72px} .hc-dots{bottom:30px} }
+.upcoming{border-bottom:1px solid #e6d9cc}
