@@ -1,0 +1,80 @@
+@media (min-width:1101px) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+/* Desktop-only cinema effects. Loaded on demand by fx.js; phones never download it. */
+
+/* 1 · Camera mascot */
+.fx-cam{position:fixed;left:22px;bottom:22px;z-index:45;display:flex;align-items:flex-end;gap:10px;pointer-events:none}
+.fx-cam-btn{pointer-events:auto;background:none;border:0;padding:0;cursor:pointer;animation:fxBob 2.6s ease-in-out infinite;will-change:transform}
+.fx-cam-btn:focus-visible{outline:2px solid #b52121;outline-offset:4px;border-radius:10px}
+.fx-shutter{transform-origin:32px 36px;transform:scaleY(0);animation:fxBlink 4s infinite}
+.fx-cam-tip{pointer-events:auto;position:relative;background:#fff;border:1px solid #e6d9cc;border-radius:12px;padding:10px 34px 10px 14px;font-size:13px;color:#4a1419;box-shadow:0 10px 28px rgba(40,14,18,.16);max-width:260px;margin-bottom:34px;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s}
+.fx-cam-tip.on{opacity:1;transform:none}
+.fx-cam-tip a{color:#b52121;font-weight:700;border-bottom:1px solid currentColor}
+.fx-cam-x{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;line-height:1;color:#8a6e6e;cursor:pointer;padding:4px}
+@keyframes fxBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes fxBlink{0%,88%,100%{transform:scaleY(0)}92%{transform:scaleY(1)}}
+
+/* 3 · Clapperboard slate on page hero */
+.fx-slate{position:absolute;top:22px;right:28px;z-index:4;width:168px;pointer-events:none;animation:fxSlateOut .5s 1.6s forwards}
+.fx-slate-bar{height:22px;border-radius:3px;background:repeating-linear-gradient(135deg,#f3ebe1 0 14px,#1d181c 14px 28px)}
+.fx-slate-top{transform-origin:0 100%;transform:rotate(-26deg);animation:fxClap .32s .35s cubic-bezier(.6,0,.9,1) forwards}
+.fx-slate-body{margin-top:4px;background:#1d181c;color:#f3ebe1;border:1px solid #3a3034;border-radius:0 0 5px 5px;padding:10px 12px}
+.fx-slate-body small{display:block;font-size:10px;letter-spacing:.18em;color:#e9aca0}
+.fx-slate-body b{display:block;font-family:Georgia,serif;font-weight:400;font-size:17px;margin-top:2px}
+@keyframes fxClap{to{transform:rotate(0)}}
+@keyframes fxSlateOut{to{opacity:0;transform:translateY(-8px)}}
+
+/* 4 · Projector light sweep (patrons, story cards) */
+.patron-card,.card:not(.card-compact):not(.member-compact) .card-photo{position:relative;overflow:hidden}
+.patron-card::after,.card:not(.card-compact):not(.member-compact) .card-photo::after{content:'';position:absolute;top:0;bottom:0;left:0;width:45%;background:linear-gradient(100deg,transparent,rgba(255,243,230,.38),transparent);transform:translateX(-120%);pointer-events:none;z-index:2}
+.patron-card:hover::after,.card:not(.card-compact):not(.member-compact):hover .card-photo::after{transition:transform .9s ease;transform:translateX(330%)}
+
+/* 5 · Marquee bulbs around the Coming up strip */
+.upcoming{position:relative}
+.upcoming::before,.upcoming::after{content:'';position:absolute;left:0;right:0;height:8px;pointer-events:none;background:radial-gradient(circle,#ffcf8a 0 2.5px,transparent 3.2px) 0 50%/22px 8px repeat-x;animation:fxBulb 1.3s steps(1) infinite}
+.upcoming::before{top:3px}.upcoming::after{bottom:3px;animation-delay:-.65s}
+.upcoming:hover::before,.upcoming:hover::after{filter:drop-shadow(0 0 3px #ffb35c)}
+@keyframes fxBulb{0%{background-position-x:0;opacity:1}50%{background-position-x:11px;opacity:.75}}
+
+/* 6 · Ticket-stub event cards */
+.card-compact{position:relative;overflow:visible}
+.card-compact .card-photo{border-radius:10px 10px 0 0}
+.card-compact .card-content{position:relative;margin-right:46px;border-right:2px dashed #e2d3c4}
+.card-compact .card-content::after{content:'ADMIT ONE';position:absolute;top:0;bottom:0;right:-48px;width:46px;writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;font-size:10px;letter-spacing:.3em;font-weight:800;color:#6e1f26;background:#fbf6f0;border-radius:0 0 10px 0;transform-origin:0 100%;transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
+.card-compact:hover .card-content::after{transform:translate(8px,6px) rotate(7deg)}
+.card-compact .fx-stamp{position:absolute;right:58px;top:14px;border:2px solid #b52121;color:#b52121;font-size:10px;font-weight:800;letter-spacing:.14em;padding:3px 7px;border-radius:4px;transform:rotate(-10deg) scale(1.5);opacity:0;transition:opacity .2s,transform .25s cubic-bezier(.3,1.6,.5,1);pointer-events:none}
+.card-compact:hover .fx-stamp{opacity:1;transform:rotate(-10deg) scale(1)}
+
+/* 8 · Screenplay eyebrows */
+.fx-type{font-family:'Courier New',Courier,monospace!important;letter-spacing:.04em!important;display:inline-block;white-space:nowrap;overflow:hidden;width:0;border-right:2px solid currentColor;vertical-align:bottom}
+.fx-type.go{animation:fxType var(--d) steps(var(--n)) forwards,fxCaret .7s step-end 4}
+.fx-type.done{width:auto;border-right-color:transparent}
+@keyframes fxType{to{width:calc(var(--n) * 1ch + 2px)}}
+@keyframes fxCaret{50%{border-right-color:transparent}}
+
+/* 10 · Film-strip rows */
+.fx-strip{display:flex!important;gap:16px!important;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 16px!important;background:#120d0f;border-radius:6px;cursor:grab;scrollbar-width:none;position:relative;
+  background-image:radial-gradient(circle at 50% 50%,#3a2f33 0 5px,transparent 5.5px),radial-gradient(circle at 50% 50%,#3a2f33 0 5px,transparent 5.5px);
+  background-size:26px 14px;background-repeat:repeat-x;background-position:0 6px,0 calc(100% - 6px)}
+.fx-strip::-webkit-scrollbar{display:none}
+.fx-strip.drag{cursor:grabbing;scroll-snap-type:none}
+.fx-strip>*{flex:0 0 340px;scroll-snap-align:start}
+.fx-strip.drag a{pointer-events:none}
+
+/* 11 · House lights */
+.fx-house{position:fixed;inset:0;background:#0b0809;opacity:0;pointer-events:none;z-index:60;transition:opacity .6s ease}
+.fx-house.on{opacity:.88;pointer-events:auto;cursor:pointer}
+.fx-lit{position:relative;z-index:61}
+.fx-house-hint{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);z-index:62;color:#e9dccf;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:0;transition:opacity .6s;pointer-events:none}
+.fx-house.on+.fx-house-hint{opacity:.8}
+
+/* 12 · Viewfinder on member photos */
+.member-compact .card-photo{position:relative}
+.member-compact .card-photo::before,.member-compact .card-photo::after{position:absolute;z-index:3;pointer-events:none;opacity:0;transition:opacity .2s,inset .25s}
+.member-compact .card-photo::before{content:'';inset:4px;
+  background:linear-gradient(#fff,#fff) 0 0/16px 2px,linear-gradient(#fff,#fff) 0 0/2px 16px,linear-gradient(#fff,#fff) 100% 0/16px 2px,linear-gradient(#fff,#fff) 100% 0/2px 16px,linear-gradient(#fff,#fff) 0 100%/16px 2px,linear-gradient(#fff,#fff) 0 100%/2px 16px,linear-gradient(#fff,#fff) 100% 100%/16px 2px,linear-gradient(#fff,#fff) 100% 100%/2px 16px;background-repeat:no-repeat}
+.member-compact .card-photo::after{content:'● REC';top:20px;left:24px;font-size:11px;font-weight:800;letter-spacing:.12em;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.5)}
+.member-compact:hover .card-photo::before{opacity:1;inset:12px}
+.member-compact:hover .card-photo::after{opacity:1;animation:fxRec 1s step-end infinite}
+@keyframes fxRec{50%{color:#ff5a4f}}
+
+}
