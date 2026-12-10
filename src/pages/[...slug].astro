@@ -4,7 +4,7 @@ import { setRoute, output, members, filmEvents, masterclasses, news } from '../l
 
 export function getStaticPaths() {
   // internal route -> public URL slug
-  const pages = ['home', 'about', 'fellowship', 'fellows', 'institutes', 'programmes', 'filmclub',
+  const pages = ['home', 'about', 'fellowship', 'institutes', 'programmes', 'filmclub',
     'masterclasses', 'members', 'awards', 'patrons', 'impact', 'news', 'contact', 'privacy', 'sitemap', 'thank-you'];
   const slugFor = (r: string) => (r === 'home' ? undefined : r === 'patrons' ? 'become-a-patron' : r);
   const routes = [

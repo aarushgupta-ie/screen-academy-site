@@ -1,7 +1,7 @@
 ---
 import '../styles/site.css';
 import '../styles/palettes.css';
-import { setRoute, header, footer, searchOverlay, dialog, NAMES, crumbTrail, stickyCta, href, pageMeta } from '../lib/site.js';
+import { setRoute, header, footer, searchOverlay, dialog, popLayer, NAMES, crumbTrail, stickyCta, href, pageMeta } from '../lib/site.js';
 
 interface Props { route: string; body: string; title?: string; description?: string; noindex?: boolean }
 const { route, body, title, description, noindex = false } = Astro.props;
@@ -34,14 +34,14 @@ const siteLd = page === 'home' ? { '@context': 'https://schema.org', '@type': 'W
 const itemLd = meta.ld ? { ...meta.ld, image: meta.ld.image ? abs(meta.ld.image) : undefined, url: canonical ?? undefined } : null;
 const ldBlocks = [orgLd, siteLd, crumbLd, itemLd].filter(Boolean).map((o) => JSON.stringify(o));
 
-const shell = header() + `<main id="main-content">` + body + `</main>` + footer() + stickyCta() + searchOverlay() + dialog() + `<div class="toast" id="toast" aria-live="polite" role="status"></div>`;
+const shell = header() + `<main id="main-content">` + body + `</main>` + footer() + stickyCta() + searchOverlay() + dialog() + popLayer() + `<div class="toast" id="toast" aria-live="polite" role="status"></div>`;
 ---
 <!doctype html>
 <html lang="en-IN">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#faf8f4" />
+    <meta name="theme-color" content="#ffffff" />
     <title>{pageTitle}</title>
     <meta name="description" content={pageDescription} />
     {noindex ? <meta name="robots" content="noindex, follow" /> : <meta name="robots" content="index, follow, max-image-preview:large" />}
