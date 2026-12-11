@@ -85,3 +85,9 @@ html{--art-bg:#0b0b0b;--art-glow:#3a3a3a;--art-strip:#000;--art-ring:#d9d9d9;--a
 .hc-intro .intro-text{z-index:2}
 @media(max-width:700px){.hc-intro .hc-shade{background:rgba(0,0,0,.66)}}
 @media(max-width:700px){.hc-intro .intro-text{padding:0 58px 0 22px}.hc-intro h1{font-size:23px}}
+/* Carousel arrows: drawn chevron, centred */
+.hc-arrow{font-size:0;display:grid;place-items:center;padding:0;transition:background .15s,border-color .15s}
+.hc-arrow::before{content:"";width:11px;height:11px;border-top:2px solid #fff;border-right:2px solid #fff;transform:translateX(-2px) rotate(45deg)}
+.hc-prev::before{transform:translateX(2px) rotate(-135deg)}
+.hc-arrow:hover{background:#fff;border-color:#fff}.hc-arrow:hover::before{border-color:#111}
+@media(max-width:700px){.hc-arrow{display:none}}
