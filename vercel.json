@@ -1,7 +1,34 @@
 {
   "redirects": [
-    { "source": "/partnerships", "destination": "/become-a-patron", "permanent": true },
-    { "source": "/patrons", "destination": "/become-a-patron", "permanent": true },
-    { "source": "/fellows", "destination": "/fellowship", "permanent": true }
+    {"source": "/partnerships", "destination": "/contact", "permanent": true},
+    {"source": "/patrons", "destination": "/contact", "permanent": true},
+    {"source": "/become-a-patron", "destination": "/contact", "permanent": true},
+    {"source": "/impact", "destination": "/about", "permanent": true},
+    {"source": "/fellows", "destination": "/fellowship", "permanent": true},
+    {"source": "/filmclub", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/toh-ti-ani-fuji-delhi", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/shape-of-momo-mumbai", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/shape-of-momo", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/tighee-mumbai", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/tighee-delhi", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/bad-girl-mumbai", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/bad-girl-delhi", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/jugnuma-mumbai", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/jugnuma-delhi", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/sholay-mumbai", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/sholay-delhi", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/sabar-bonda-mumbai", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/sabar-bonda-delhi", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/humans-in-the-loop-mumbai", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/humans-in-the-loop-delhi", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/inn-galiyon-mein-mumbai", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/inn-galiyon-mein-delhi", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/all-we-imagine-as-light-mumbai", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/all-we-imagine-as-light-delhi", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/village-rockstars-2-mumbai", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/village-rockstars-2-delhi", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/girls-will-be-girls-mumbai", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/girls-will-be-girls-delhi", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true},
+    {"source": "/event/all-we-imagine-as-light-delhi-2024", "destination": "https://expressfilmclub.indianexpress.com/", "permanent": true}
   ]
 }
