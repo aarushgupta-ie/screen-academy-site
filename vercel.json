@@ -1,5 +1,6 @@
 {
   "redirects": [
+    {"source": "/programmes", "destination": "/masterclasses", "permanent": true},
     {"source": "/institutes", "destination": "/fellowship", "permanent": true},
     {"source": "/partnerships", "destination": "/contact", "permanent": true},
     {"source": "/patrons", "destination": "/contact", "permanent": true},

@@ -4,7 +4,7 @@ import { setRoute, output, members, masterclasses, news } from '../lib/site.js';
 
 export function getStaticPaths() {
   // internal route -> public URL slug
-  const pages = ['home', 'about', 'fellowship', 'programmes',
+  const pages = ['home', 'about', 'fellowship', 
     'masterclasses', 'members', 'awards', 'news', 'contact', 'privacy', 'sitemap', 'thank-you'];
   const slugFor = (r: string) => (r === 'home' ? undefined : r);
   const routes = [
